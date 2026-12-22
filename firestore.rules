@@ -1,0 +1,133 @@
+rules_version = '2';
+
+// Assumed Data Model:
+// Collection users (ID: Firebase Auth UID) ->
+//   uid: string (required, immutable, == auth.uid on create, size <= 128)
+//   displayName: string (required, size 1..120)
+//   photoURL: string (optional, valid URL, size <= 2048)
+//   role: string (required, 'student' on self-create, immutable by non-admin)
+//   track: string (required, '50' or '150')
+//   unlockedStage: number (required, 1 on self-create, range 1..4, immutable by non-admin)
+//   pendingStage: number (required, 0 on self-create, range 0..4; student may request unlockedStage + 1)
+//   requestNote: string (optional, size <= 1000)
+//   hoursLogged: number (required, range 0..1000)
+//   readModules: map (optional, keys <= 100)
+//   checks: map (optional, keys <= 100)
+//   hours: map (optional, keys <= 100)
+//   updatedAt: timestamp (required)
+//
+// Collection modules (ID: moduleId) ->
+//   id: string (required, immutable, size 1..100)
+//   stage: number (required, range 1..4)
+//   order: number (required, range 0..100)
+//   readMinutes: number (required, range 1..240)
+//   title: map (required, keys 1..20)
+//   summary: map (required, keys 1..20)
+//   body: map (required, keys 1..20)
+//   resources: list (optional, size <= 20)
+//   updatedAt: timestamp (required)
+//
+// Access Matrix:
+// Collection users ->
+//   get: owner or admin
+//   list: admin only (no broad cross-user listing)
+//   create: owner (role == 'student', unlockedStage == 1, pendingStage == 0)
+//   update: admin (all valid fields) OR owner (role, uid, unlockedStage immutable; pendingStage in [0, unlockedStage + 1])
+//   delete: admin only
+// Collection modules ->
+//   get, list: any authenticated user
+//   create, update, delete: admin only
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isAuthenticated()
+        && request.auth.token.email == 'tshert.top@gmail.com'
+        && request.auth.token.email_verified == true;
+    }
+
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    function isValidUrl(url) {
+      return url is string && url.size() <= 2048 && (url.matches("^https://.*") || url.matches("^http://.*"));
+    }
+
+    function isValidUser(data) {
+      return data.keys().hasAll(['uid', 'displayName', 'role', 'track', 'unlockedStage', 'pendingStage', 'hoursLogged', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'photoURL', 'role', 'track', 'unlockedStage', 'pendingStage', 'requestNote', 'hoursLogged', 'readModules', 'checks', 'hours', 'updatedAt'])
+        && data.uid is string && data.uid.size() >= 1 && data.uid.size() <= 128
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 120
+        && (!('photoURL' in data) || data.photoURL == '' || isValidUrl(data.photoURL))
+        && (data.role == 'student' || data.role == 'admin')
+        && (data.track == '50' || data.track == '150')
+        && data.unlockedStage is number && data.unlockedStage >= 1 && data.unlockedStage <= 4
+        && data.pendingStage is number && data.pendingStage >= 0 && data.pendingStage <= 4
+        && (!('requestNote' in data) || (data.requestNote is string && data.requestNote.size() <= 1000))
+        && data.hoursLogged is number && data.hoursLogged >= 0 && data.hoursLogged <= 1000
+        && (!('readModules' in data) || (data.readModules is map && data.readModules.size() <= 100))
+        && (!('checks' in data) || (data.checks is map && data.checks.size() <= 100))
+        && (!('hours' in data) || (data.hours is map && data.hours.size() <= 100))
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidModule(data) {
+      return data.keys().hasAll(['id', 'stage', 'order', 'readMinutes', 'title', 'summary', 'body', 'updatedAt'])
+        && data.keys().hasOnly(['id', 'stage', 'order', 'readMinutes', 'title', 'summary', 'body', 'resources', 'updatedAt'])
+        && data.id is string && data.id.size() >= 1 && data.id.size() <= 100
+        && data.stage is number && data.stage >= 1 && data.stage <= 4
+        && data.order is number && data.order >= 0 && data.order <= 100
+        && data.readMinutes is number && data.readMinutes >= 1 && data.readMinutes <= 240
+        && data.title is map && data.title.size() >= 1 && data.title.size() <= 20
+        && data.summary is map && data.summary.size() >= 1 && data.summary.size() <= 20
+        && data.body is map && data.body.size() >= 1 && data.body.size() <= 20
+        && (!('resources' in data) || (data.resources is list && data.resources.size() <= 20))
+        && data.updatedAt is timestamp;
+    }
+
+    match /users/{userId} {
+      allow get: if isOwner(userId) || isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidUser(request.resource.data)
+        && (
+          (isOwner(userId)
+            && request.resource.data.uid == userId
+            && request.resource.data.role == 'student'
+            && request.resource.data.unlockedStage == 1
+            && request.resource.data.pendingStage == 0)
+          || isAdmin()
+        );
+      allow update: if isValidUser(request.resource.data)
+        && areImmutableFieldsUnchanged(['uid'])
+        && (
+          isAdmin()
+          || (isOwner(userId)
+            && areImmutableFieldsUnchanged(['role', 'unlockedStage'])
+            && (request.resource.data.pendingStage == 0
+              || request.resource.data.pendingStage == resource.data.unlockedStage + 1
+              || request.resource.data.pendingStage == resource.data.pendingStage))
+        );
+      allow delete: if isAdmin();
+    }
+
+    match /modules/{moduleId} {
+      allow get, list: if isAuthenticated();
+      allow create: if isAdmin() && isValidModule(request.resource.data) && request.resource.data.id == moduleId;
+      allow update: if isAdmin() && isValidModule(request.resource.data) && areImmutableFieldsUnchanged(['id']);
+      allow delete: if isAdmin();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

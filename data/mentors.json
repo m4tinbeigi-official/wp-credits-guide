@@ -1,0 +1,1917 @@
+{
+  "version": 1,
+  "source": "https://make.wordpress.org/community/handbook/education/credits/#mentors",
+  "updatedAt": "2026-12-22T20:03:00Z",
+  "total": 118,
+  "mentors": [
+    {
+      "name": "Abdullah Ramzan",
+      "profileUrl": "https://profiles.wordpress.org/abdullahramzan/",
+      "countries": [
+        "Pakistan"
+      ],
+      "languages": [
+        "English",
+        "Urdu",
+        "Western Punjabi"
+      ],
+      "areas": [
+        "Community",
+        "Plugins",
+        "Support",
+        "Core",
+        "Themes",
+        "Polyglots",
+        "Test"
+      ]
+    },
+    {
+      "name": "Abel Vargas Vida",
+      "profileUrl": "https://profiles.wordpress.org/website-redirect/",
+      "countries": [
+        "Bolivia"
+      ],
+      "languages": [
+        "English",
+        "Hausa",
+        "Spanish"
+      ],
+      "areas": [
+        "Core",
+        "Design",
+        "Polyglots",
+        "Test",
+        "Training",
+        "TV"
+      ]
+    },
+    {
+      "name": "Ahmed Kabir Chaion",
+      "profileUrl": "https://profiles.wordpress.org/chaion07/",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "Bengali",
+        "English"
+      ],
+      "areas": [
+        "Accessibility",
+        "Community",
+        "Core",
+        "Design",
+        "Documentation",
+        "Hosting",
+        "Marketing",
+        "TV",
+        "Polyglots",
+        "Photos",
+        "Media Corps"
+      ]
+    },
+    {
+      "name": "Alex Cuadra",
+      "profileUrl": "https://profiles.wordpress.org/alexcu21/",
+      "countries": [
+        "Nicaragua"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "areas": [
+        "Community",
+        "Test",
+        "Playground",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Alexander Gounder",
+      "profileUrl": "https://profiles.wordpress.org/gounder",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Community"
+      ]
+    },
+    {
+      "name": "Alina Kakshapati",
+      "profileUrl": "https://profiles.wordpress.org/aleenak19/",
+      "countries": [
+        "Nepal"
+      ],
+      "languages": [
+        "English",
+        "Nepali",
+        "Hindi"
+      ],
+      "areas": [
+        "Photos",
+        "Community",
+        "Documentation",
+        "Support"
+      ]
+    },
+    {
+      "name": "Ana Delia Campo Sevil",
+      "profileUrl": "https://profiles.wordpress.org/ezetra/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": []
+    },
+    {
+      "name": "Anand Upadhyay",
+      "profileUrl": "https://profiles.wordpress.org/anandau14/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "areas": [
+        "Community",
+        "Polyglots",
+        "Documentation",
+        "Plugins",
+        "Support",
+        "Photos"
+      ]
+    },
+    {
+      "name": "Angel Zinsel",
+      "profileUrl": "https://profiles.wordpress.org/zinanga/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "areas": [
+        "Community",
+        "Support",
+        "TV",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Ankit Panchal",
+      "profileUrl": "https://profiles.wordpress.org/ankitmaru/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Core AI",
+        "CLI",
+        "Core",
+        "Plugins",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Ann Mills",
+      "profileUrl": "https://profiles.wordpress.org/annomills/",
+      "countries": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Design",
+        "Marketing",
+        "Plugins"
+      ]
+    },
+    {
+      "name": "Anne Wuokko",
+      "profileUrl": "https://profiles.wordpress.org/amwuokko/",
+      "countries": [
+        "Finland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": []
+    },
+    {
+      "name": "Arief Burhanuddin",
+      "profileUrl": "https://profiles.wordpress.org/surip",
+      "countries": [
+        "Indonesia"
+      ],
+      "languages": [
+        "Indonesian"
+      ],
+      "areas": []
+    },
+    {
+      "name": "Arslan Kalwar",
+      "profileUrl": "https://profiles.wordpress.org/passoniate/",
+      "countries": [
+        "Pakistan"
+      ],
+      "languages": [
+        "Urdu",
+        "Hindi"
+      ],
+      "areas": [
+        "Polyglots",
+        "Support",
+        "TV"
+      ]
+    },
+    {
+      "name": "Atikur Rahman",
+      "profileUrl": "https://profiles.wordpress.org/atik0130961",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "Bangla"
+      ],
+      "areas": [
+        "Photos",
+        "Playground"
+      ]
+    },
+    {
+      "name": "Berta Minguela Domingo",
+      "profileUrl": "https://profiles.wordpress.org/bertaminguela/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": [
+        "Community",
+        "Marketing",
+        "Design"
+      ]
+    },
+    {
+      "name": "Bud Kraus",
+      "profileUrl": "https://profiles.wordpress.org/trynet/",
+      "countries": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Test",
+        "Community",
+        "Themes",
+        "Training"
+      ]
+    },
+    {
+      "name": "Carla Pumutxa",
+      "profileUrl": "https://profiles.wordpress.org/pumutxa/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": [
+        "Community",
+        "Marketing"
+      ]
+    },
+    {
+      "name": "Celi Garoe",
+      "profileUrl": "https://profiles.wordpress.org/celigaroe/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "areas": [
+        "Community",
+        "TV"
+      ]
+    },
+    {
+      "name": "Christopher David Lépiz Muñoz",
+      "profileUrl": "https://profiles.wordpress.org/clepiz7/",
+      "countries": [
+        "Costa Rica"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": [
+        "Core",
+        "Polyglots",
+        "Photos",
+        "Comu"
+      ]
+    },
+    {
+      "name": "Corey Hall",
+      "profileUrl": "https://profiles.wordpress.org/coreyhall93/",
+      "countries": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Community",
+        "Design",
+        "Documentation"
+      ]
+    },
+    {
+      "name": "Dan Knauss",
+      "profileUrl": "https://profiles.wordpress.org/dpknauss/",
+      "countries": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Community",
+        "Documentation"
+      ]
+    },
+    {
+      "name": "Dayana Vindas Sosa",
+      "profileUrl": "https://profiles.wordpress.org/dayavi28/",
+      "countries": [
+        "Costa Rica"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": [
+        "Marketing",
+        "Documentation"
+      ]
+    },
+    {
+      "name": "Dhrumil Kumbhani",
+      "profileUrl": "https://profiles.wordpress.org/dhrumilk/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Hindi",
+        "Gujarati"
+      ],
+      "areas": [
+        "Core",
+        "Polyglots",
+        "Test",
+        "Plugins"
+      ]
+    },
+    {
+      "name": "Diego Gallego Cristóbal",
+      "profileUrl": "https://profiles.wordpress.org/profesordiegogc",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": []
+    },
+    {
+      "name": "Dilip Modhavadiya",
+      "profileUrl": "https://profiles.wordpress.org/dilip2615",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "Gujarati",
+        "Hindi",
+        "English"
+      ],
+      "areas": [
+        "TV",
+        "Core",
+        "Core AI",
+        "Polyglots",
+        "Support",
+        "Test",
+        "Documentation"
+      ]
+    },
+    {
+      "name": "Eisha Noor",
+      "profileUrl": "https://profiles.wordpress.org/eishanoor/",
+      "countries": [
+        "Pakistan"
+      ],
+      "languages": [
+        "Urdu",
+        "English",
+        "Western Punjabi",
+        "Hindi"
+      ],
+      "areas": [
+        "Community",
+        "Core",
+        "Core AI",
+        "Polyglots",
+        "Support"
+      ]
+    },
+    {
+      "name": "Eleonora Anzini",
+      "profileUrl": "https://profiles.wordpress.org/eleonoraanzini/",
+      "countries": [
+        "Italy"
+      ],
+      "languages": [
+        "Italian",
+        "English"
+      ],
+      "areas": [
+        "Design",
+        "Community"
+      ]
+    },
+    {
+      "name": "Elineth Morera Campos",
+      "profileUrl": "https://profiles.wordpress.org/emorera/",
+      "countries": [
+        "Costa Rica"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": [
+        "Photos"
+      ]
+    },
+    {
+      "name": "Emese Tóth",
+      "profileUrl": "https://profiles.wordpress.org/naoko01/",
+      "countries": [
+        "Hungary"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Emilia Pustelnik",
+      "profileUrl": "https://profiles.wordpress.org/emiliasmarthost/",
+      "countries": [
+        "Poland"
+      ],
+      "languages": [
+        "Polish",
+        "English"
+      ],
+      "areas": []
+    },
+    {
+      "name": "Fahim Murshed",
+      "profileUrl": "https://profiles.wordpress.org/fahimmurshed",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "areas": [
+        "Themes",
+        "Hosting",
+        "Support",
+        "Photos",
+        "Meta"
+      ]
+    },
+    {
+      "name": "Fernando Vara Braojos",
+      "profileUrl": "https://profiles.wordpress.org/fvarab/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": []
+    },
+    {
+      "name": "Francesco Di Candia",
+      "profileUrl": "https://profiles.wordpress.org/francescodicandia/",
+      "countries": [
+        "Italy"
+      ],
+      "languages": [
+        "English",
+        "Italian"
+      ],
+      "areas": [
+        "Community",
+        "Support"
+      ]
+    },
+    {
+      "name": "Ganga Kafle",
+      "profileUrl": "https://profiles.wordpress.org/kafleg/",
+      "countries": [
+        "Nepal",
+        "Australia"
+      ],
+      "languages": [
+        "English",
+        "Nepali",
+        "Hindi"
+      ],
+      "areas": [
+        "Plugins",
+        "Themes",
+        "Test",
+        "Comu",
+        "Community",
+        "Core",
+        "Support",
+        "Polyglots",
+        "Photos",
+        "Documentation",
+        "Training",
+        "Marketing",
+        "Meta"
+      ]
+    },
+    {
+      "name": "Hardik Sharma",
+      "profileUrl": "https://profiles.wordpress.org/hardiksharma/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "areas": [
+        "Plugins",
+        "Photos",
+        "Polyglots",
+        "Support"
+      ]
+    },
+    {
+      "name": "Huzaifa Al Mesbah",
+      "profileUrl": "https://profiles.wordpress.org/huzaifaalmesbah/",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "Bengali",
+        "English"
+      ],
+      "areas": [
+        "Core",
+        "Core AI",
+        "Test",
+        "Training"
+      ]
+    },
+    {
+      "name": "Iqbal Hossain",
+      "profileUrl": "https://profiles.wordpress.org/iqbal1hossain/profile/",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "areas": [
+        "Photos",
+        "Plugins",
+        "Design"
+      ]
+    },
+    {
+      "name": "Ishika Bansal",
+      "profileUrl": "https://profiles.wordpress.org/ishikaatxecurify/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "areas": [
+        "Core"
+      ]
+    },
+    {
+      "name": "Isotta Peira",
+      "profileUrl": "https://profiles.wordpress.org/peiraisotta/",
+      "countries": [
+        "Italy"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "Italian"
+      ],
+      "areas": [
+        "Community"
+      ]
+    },
+    {
+      "name": "Ivana Ćirković",
+      "profileUrl": "https://profiles.wordpress.org/organvlasti",
+      "countries": [
+        "Serbia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Community",
+        "Marketing",
+        "Polyglots",
+        "Training"
+      ]
+    },
+    {
+      "name": "Jakub Czechowski",
+      "profileUrl": "https://profiles.wordpress.org/jakubczechowski/",
+      "countries": [
+        "Poland"
+      ],
+      "languages": [
+        "Polish"
+      ],
+      "areas": [
+        "Polyglots",
+        "Plugins",
+        "Themes"
+      ]
+    },
+    {
+      "name": "Jesse Mwangi",
+      "profileUrl": "https://profiles.wordpress.org/aquila20",
+      "countries": [
+        "Kenya"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Community",
+        "Photos",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Jina Catherine Zarabanda Gomez",
+      "profileUrl": "https://profiles.wordpress.org/lowkyta/",
+      "countries": [
+        "Mexico"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "areas": [
+        "Community",
+        "Design",
+        "Training"
+      ]
+    },
+    {
+      "name": "Jordan Hlebarov",
+      "profileUrl": "https://profiles.wordpress.org/jdbg/",
+      "countries": [
+        "Bulgaria"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Community",
+        "Design",
+        "Themes"
+      ]
+    },
+    {
+      "name": "Jorge Bañón",
+      "profileUrl": "https://profiles.wordpress.org/jorgebanon/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": [
+        "Marketing",
+        "Training"
+      ]
+    },
+    {
+      "name": "Jos Velasco",
+      "profileUrl": "https://profiles.wordpress.org/josvelasco/",
+      "countries": [
+        "Mexico"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "areas": [
+        "Community",
+        "Hosting",
+        "Support"
+      ]
+    },
+    {
+      "name": "Juan Armada Blanco",
+      "profileUrl": "https://profiles.wordpress.org/jarmada/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": []
+    },
+    {
+      "name": "Kamrul Hossain",
+      "profileUrl": "https://profiles.wordpress.org/elitekamrul/",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "Bengali",
+        "English"
+      ],
+      "areas": [
+        "Hosting",
+        "Support"
+      ]
+    },
+    {
+      "name": "Kateryna Starostenko Bondarenko",
+      "profileUrl": "https://profiles.wordpress.org/starkateryna",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": []
+    },
+    {
+      "name": "Kel Santiago-Pilarski",
+      "profileUrl": "https://profiles.wordpress.org/kel-dc/",
+      "countries": [
+        "Japan"
+      ],
+      "languages": [
+        "English",
+        "Tagalog (Filipino)"
+      ],
+      "areas": [
+        "Community",
+        "Polyglots",
+        "Support",
+        "Photos",
+        "TV"
+      ]
+    },
+    {
+      "name": "Kishor Kumar Mahato",
+      "profileUrl": "https://profiles.wordpress.org/cyberkishor/",
+      "countries": [
+        "Nepal"
+      ],
+      "languages": [
+        "English",
+        "Nepali"
+      ],
+      "areas": [
+        "CLI",
+        "Plugins",
+        "Themes"
+      ]
+    },
+    {
+      "name": "Kofi Mokome",
+      "profileUrl": "https://profiles.wordpress.org/kofimokome/",
+      "countries": [
+        "Cameroon"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Plugins",
+        "Community",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Krupa Nanda",
+      "profileUrl": "https://profiles.wordpress.org/krupajnanda/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Hindi",
+        "Gujarati"
+      ],
+      "areas": [
+        "Accessibility",
+        "Test",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Laura Sacco",
+      "profileUrl": "https://profiles.wordpress.org/lasacco/",
+      "countries": [
+        "Italy"
+      ],
+      "languages": [
+        "Italian",
+        "English"
+      ],
+      "areas": [
+        "Polyglots",
+        "Community"
+      ]
+    },
+    {
+      "name": "Lidia Arroyo Vargas",
+      "profileUrl": "https://profiles.wordpress.org/lidarroy/",
+      "countries": [
+        "Costa Rica"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": [
+        "Community"
+      ]
+    },
+    {
+      "name": "Lua Salazar",
+      "profileUrl": "https://profiles.wordpress.org/sion99/",
+      "countries": [
+        "Nicaragua"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": [
+        "Community",
+        "Marketing",
+        "TV",
+        "Media Corps",
+        "Photos",
+        "Playground"
+      ]
+    },
+    {
+      "name": "Luis Miguel Climent",
+      "profileUrl": "https://profiles.wordpress.org/lmcliment/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish",
+        "Catalan"
+      ],
+      "areas": [
+        "Community",
+        "Photos",
+        "TV"
+      ]
+    },
+    {
+      "name": "Maciej Pilarski",
+      "profileUrl": "https://profile.wordpress.org/gomp",
+      "countries": [
+        "Poland"
+      ],
+      "languages": [
+        "English",
+        "Polish"
+      ],
+      "areas": [
+        "Community",
+        "Documentation",
+        "Support",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Magdalena Ślęzak",
+      "profileUrl": "https://profiles.wordpress.org/magdalenaslezak/",
+      "countries": [
+        "Poland"
+      ],
+      "languages": [
+        "English",
+        "Polish"
+      ],
+      "areas": []
+    },
+    {
+      "name": "Maikku Sarvas",
+      "profileUrl": "https://profiles.wordpress.org/msarvas/",
+      "countries": [
+        "Finland"
+      ],
+      "languages": [
+        "English",
+        "Finnish"
+      ],
+      "areas": [
+        "Accessibility",
+        "Training",
+        "Design",
+        "Themes",
+        "Community",
+        "Hosting"
+      ]
+    },
+    {
+      "name": "Mainul Kabir Aion",
+      "profileUrl": "https://profiles.wordpress.org/aion11/",
+      "countries": [
+        "Malaysia",
+        "Bangladesh"
+      ],
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "areas": [
+        "Community",
+        "Core",
+        "Marketing",
+        "Polyglots",
+        "Training"
+      ]
+    },
+    {
+      "name": "Makarand Gangaram Mane",
+      "profileUrl": "https://profiles.wordpress.org/mkrndmane",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Hindi",
+        "Marathi"
+      ],
+      "areas": [
+        "Photos",
+        "Polyglots",
+        "TV",
+        "Community"
+      ]
+    },
+    {
+      "name": "Manuel Camargo",
+      "profileUrl": "https://profiles.wordpress.org/sirlouen/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Core"
+      ]
+    },
+    {
+      "name": "Manuel Climent Donaire",
+      "profileUrl": "https://profiles.wordpress.org/mclimentd/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": []
+    },
+    {
+      "name": "Mariela Ugalde Díaz",
+      "profileUrl": "https://profiles.wordpress.org/profemari/",
+      "countries": [
+        "Costa Rica"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": [
+        "Photos",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Mariusz Szatkowski",
+      "profileUrl": "https://profiles.wordpress.org/motylanogha/",
+      "countries": [
+        "Poland"
+      ],
+      "languages": [
+        "English",
+        "Polish"
+      ],
+      "areas": [
+        "Polyglots",
+        "TV",
+        "Support",
+        "Community"
+      ]
+    },
+    {
+      "name": "Matin Beigi (Rick Sanchez)",
+      "profileUrl": "https://profiles.wordpress.org/matinbeigi/",
+      "countries": [
+        "Iran"
+      ],
+      "languages": [
+        "Iranian Persian"
+      ],
+      "areas": [
+        "Community",
+        "Documentation",
+        "Support",
+        "Test",
+        "Training",
+        "Themes",
+        "Plugins",
+        "Marketing",
+        "Accessibility"
+      ]
+    },
+    {
+      "name": "Matteo Enna",
+      "profileUrl": "https://profiles.wordpress.org/matteoenna/",
+      "countries": [
+        "Italy"
+      ],
+      "languages": [
+        "Italian"
+      ],
+      "areas": [
+        "Community",
+        "Plugins"
+      ]
+    },
+    {
+      "name": "Md Rashed Hossain",
+      "profileUrl": "https://profiles.wordpress.org/wprashed/",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "areas": [
+        "Hosting",
+        "Support",
+        "Photos",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Md Rashedul Islam Chowdhury (Ric)",
+      "profileUrl": "https://profiles.wordpress.org/mdridipu/",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "Bangla"
+      ],
+      "areas": [
+        "Core",
+        "Polyglots",
+        "Photos",
+        "TV"
+      ]
+    },
+    {
+      "name": "Mehraz Morshed",
+      "profileUrl": "https://profiles.wordpress.org/mehrazmorshed/",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "Bengali",
+        "English",
+        "Hindi"
+      ],
+      "areas": [
+        "Core",
+        "Core AI",
+        "Photos",
+        "Polyglots",
+        "Plugins",
+        "Themes",
+        "Playground",
+        "Hosting"
+      ]
+    },
+    {
+      "name": "Melita Poropat",
+      "profileUrl": "https://profiles.wordpress.org/mebo/",
+      "countries": [
+        "Croatia"
+      ],
+      "languages": [
+        "English",
+        "Croatian"
+      ],
+      "areas": [
+        "Themes",
+        "Plugins",
+        "Core",
+        "Accessibility",
+        "Hosting",
+        "Training"
+      ]
+    },
+    {
+      "name": "Merlin Ulloa Matamoros",
+      "profileUrl": "https://profiles.wordpress.org/merlin24/",
+      "countries": [
+        "Costa Rica"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": [
+        "Community"
+      ]
+    },
+    {
+      "name": "Mohammed Kateregga",
+      "profileUrl": "https://profiles.wordpress.org/mohkatz",
+      "countries": [
+        "Uganda"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Community",
+        "Hosting",
+        "Openverse",
+        "Photos",
+        "Polyglots",
+        "Plugins"
+      ]
+    },
+    {
+      "name": "Moses Cursor Ssebunya",
+      "profileUrl": "https://profiles.wordpress.org/mosescursor/",
+      "countries": [
+        "Uganda"
+      ],
+      "languages": [
+        "English",
+        "Swahili"
+      ],
+      "areas": [
+        "Community",
+        "Core",
+        "Openverse",
+        "Photos",
+        "Test",
+        "Themes"
+      ]
+    },
+    {
+      "name": "Mostofa Kamal Sagor",
+      "profileUrl": "https://profiles.wordpress.org/mostofakamalsagor/",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "areas": [
+        "Community"
+      ]
+    },
+    {
+      "name": "Muhammad Waqas",
+      "profileUrl": "https://profiles.wordpress.org/waqassafdar/",
+      "countries": [
+        "Pakistan"
+      ],
+      "languages": [
+        "English",
+        "Urdu",
+        "Hindi"
+      ],
+      "areas": [
+        "Core",
+        "Support",
+        "Polyglots",
+        "Core AI",
+        "Community",
+        "Plugins"
+      ]
+    },
+    {
+      "name": "Muhibul Haque",
+      "profileUrl": "https://profiles.wordpress.org/devmuhib/",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "Bengali"
+      ],
+      "areas": [
+        "Community",
+        "Training"
+      ]
+    },
+    {
+      "name": "Nasim Miah",
+      "profileUrl": "https://profiles.wordpress.org/muddassirnasim",
+      "countries": [
+        "Malaysia",
+        "Bangladesh"
+      ],
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "areas": [
+        "Accessibility",
+        "Training",
+        "Community"
+      ]
+    },
+    {
+      "name": "Nazmul Hosen",
+      "profileUrl": "https://profiles.wordpress.org/nazmul111",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "Bengali",
+        "English",
+        "Hindi",
+        "Urdu"
+      ],
+      "areas": [
+        "CLI",
+        "Core AI",
+        "Core",
+        "Photos",
+        "Plugins",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Nemanja Cimbaljevic",
+      "profileUrl": "https://profiles.wordpress.org/ziontrooper",
+      "countries": [
+        "Serbia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "CLI",
+        "Community",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Nilo Vélez",
+      "profileUrl": "https://profiles.wordpress.org/nilovelez/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "areas": [
+        "Photos",
+        "Polyglots",
+        "TV",
+        "Community"
+      ]
+    },
+    {
+      "name": "Noruzzaman",
+      "profileUrl": "https://profiles.wordpress.org/noruzzaman/",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "Bengali",
+        "English"
+      ],
+      "areas": [
+        "Training",
+        "Core",
+        "Test",
+        "Polyglots",
+        "Documentation"
+      ]
+    },
+    {
+      "name": "Oleg Apanovich",
+      "profileUrl": "https://profiles.wordpress.org/mrdollar4444",
+      "countries": [
+        "Latvia"
+      ],
+      "languages": [
+        "English",
+        "Russian"
+      ],
+      "areas": [
+        "Plugins"
+      ]
+    },
+    {
+      "name": "Patrick Lumumba",
+      "profileUrl": "https://profiles.wordpress.org/lumiblog",
+      "countries": [
+        "Kenya"
+      ],
+      "languages": [
+        "English",
+        "Swahili"
+      ],
+      "areas": [
+        "Polyglots",
+        "Test"
+      ]
+    },
+    {
+      "name": "Paula Carmona",
+      "profileUrl": "https://profiles.wordpress.org/paulacarmona/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": [
+        "Marketing",
+        "Community"
+      ]
+    },
+    {
+      "name": "Piotr Misztal",
+      "profileUrl": "https://profiles.wordpress.org/bruno2k/",
+      "countries": [
+        "Poland"
+      ],
+      "languages": [
+        "Polish"
+      ],
+      "areas": [
+        "Accessibility",
+        "Training",
+        "Photos",
+        "Polyglots",
+        "Support"
+      ]
+    },
+    {
+      "name": "Pooja Derashri",
+      "profileUrl": "https://profiles.wordpress.org/webtechpooja/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "areas": [
+        "Community",
+        "Photos",
+        "Plugins",
+        "Polyglots",
+        "Training",
+        "TV",
+        "Test"
+      ]
+    },
+    {
+      "name": "Prathamesh Palve",
+      "profileUrl": "https://profiles.wordpress.org/prathameshp/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Marathi",
+        "Hindi",
+        "Gujarati"
+      ],
+      "areas": [
+        "CLI",
+        "Community",
+        "Support",
+        "Polyglots",
+        "TV"
+      ]
+    },
+    {
+      "name": "Pratik Lal Shrestha",
+      "profileUrl": "https://profiles.wordpress.org/pratikshrestha/",
+      "countries": [
+        "Nepal"
+      ],
+      "languages": [
+        "English",
+        "Nepali"
+      ],
+      "areas": [
+        "Plugins",
+        "Themes",
+        "Photos",
+        "Core",
+        "Polyglots",
+        "TV"
+      ]
+    },
+    {
+      "name": "Rachael Jeikishore",
+      "profileUrl": "https://profiles.wordpress.org/rjeikishore/",
+      "countries": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": []
+    },
+    {
+      "name": "Rade Jekic",
+      "profileUrl": "https://profiles.wordpress.org/rjekic",
+      "countries": [
+        "Serbia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Training"
+      ]
+    },
+    {
+      "name": "Rafael Mauricio Villalta Vargas",
+      "profileUrl": "https://profiles.wordpress.org/rvillalta2190/",
+      "countries": [
+        "Costa Rica"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": [
+        "Community",
+        "Hosting"
+      ]
+    },
+    {
+      "name": "Regan Khadgi",
+      "profileUrl": "https://profiles.wordpress.org/regankhadgi/",
+      "countries": [
+        "Nepal"
+      ],
+      "languages": [
+        "English",
+        "Nepali"
+      ],
+      "areas": [
+        "Community",
+        "Plugins",
+        "Polyglots",
+        "Themes"
+      ]
+    },
+    {
+      "name": "Rita Robles Loaiza",
+      "profileUrl": "https://profiles.wordpress.org/roblesloaiza/",
+      "countries": [
+        "Costa Rica"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "areas": [
+        "Community",
+        "Photos",
+        "Polyglots",
+        "Training",
+        "TV"
+      ]
+    },
+    {
+      "name": "Roberto Vázquez",
+      "profileUrl": "https://profiles.wordpress.org/weiko/",
+      "countries": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "areas": [
+        "Community",
+        "Photos",
+        "TV",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Rolly Bueno",
+      "profileUrl": "https://profiles.wordpress.org/rollybueno/",
+      "countries": [
+        "Philippines"
+      ],
+      "languages": [
+        "English",
+        "Tagalog (Filipino)"
+      ],
+      "areas": [
+        "Core",
+        "Documentation",
+        "Hosting",
+        "Meta",
+        "Photos",
+        "Plugins",
+        "Polyglots",
+        "Test",
+        "Themes",
+        "Training",
+        "TV"
+      ]
+    },
+    {
+      "name": "Ron Oliver Clarin",
+      "profileUrl": "https://profiles.wordpress.org/merkado/",
+      "countries": [
+        "Philippines"
+      ],
+      "languages": [
+        "English",
+        "Tagalog (Filipino)"
+      ],
+      "areas": [
+        "Accessibility",
+        "Community",
+        "Training"
+      ]
+    },
+    {
+      "name": "Rubama Khanam Lamia",
+      "profileUrl": "https://profiles.wordpress.org/robamalamia999/",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "Bengali"
+      ],
+      "areas": [
+        "Photos",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Sammy Arburola",
+      "profileUrl": "https://profiles.wordpress.org/arburola/",
+      "countries": [
+        "Costa Rica"
+      ],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "areas": [
+        "Community",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Sebastian Miśniakiewicz",
+      "profileUrl": "https://profiles.wordpress.org/sebastianm/",
+      "countries": [
+        "Poland"
+      ],
+      "languages": [
+        "Polish",
+        "English"
+      ],
+      "areas": [
+        "Community",
+        "Marketing"
+      ]
+    },
+    {
+      "name": "Shady Sharaf",
+      "profileUrl": "https://profiles.wordpress.org/shadyvb/",
+      "countries": [
+        "Egypt"
+      ],
+      "languages": [
+        "English",
+        "Modern Standard Arabic"
+      ],
+      "areas": [
+        "CLI",
+        "Core",
+        "Polyglots",
+        "Playground",
+        "Core AI",
+        "Community"
+      ]
+    },
+    {
+      "name": "Shipon Karmakar",
+      "profileUrl": "https://profiles.wordpress.org/shiponkarmakar/",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "areas": [
+        "Training",
+        "Themes",
+        "Photos"
+      ]
+    },
+    {
+      "name": "Shiva Shanker Bhatta",
+      "profileUrl": "https://profiles.wordpress.org/shivashankerbhatta/",
+      "countries": [
+        "Nepal"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Accessibility",
+        "Community",
+        "Themes"
+      ]
+    },
+    {
+      "name": "Snehal Kashid",
+      "profileUrl": "https://profiles.wordpress.org/snehal5774/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Hindi",
+        "Marathi"
+      ],
+      "areas": [
+        "Photos",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Subhasis Chatterjee",
+      "profileUrl": "https://profiles.wordpress.org/quizzycal/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "areas": [
+        "Community",
+        "Marketing",
+        "Media Corps",
+        "Photos",
+        "Training"
+      ]
+    },
+    {
+      "name": "Subrata Sarkar",
+      "profileUrl": "https://profiles.wordpress.org/subrataemfluence/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Bengali",
+        "Hindi"
+      ],
+      "areas": [
+        "Core",
+        "Photos",
+        "CLI",
+        "Plugins",
+        "Themes",
+        "Community",
+        "Polyglots"
+      ]
+    },
+    {
+      "name": "Sumit Singh",
+      "profileUrl": "https://profiles.wordpress.org/sumitsingh/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Hindi",
+        "Gujarati"
+      ],
+      "areas": [
+        "Photos",
+        "Training",
+        "Core",
+        "Test",
+        "TV",
+        "Polyglots",
+        "Design",
+        "Meta"
+      ]
+    },
+    {
+      "name": "Sunil kumar Sharma",
+      "profileUrl": "https://profiles.wordpress.org/sunilkumarthz/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "areas": [
+        "Plugins",
+        "Themes",
+        "Support"
+      ]
+    },
+    {
+      "name": "Tasfia Rahman Noushin",
+      "profileUrl": "https://profiles.wordpress.org/noushin955/",
+      "countries": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "Bengali"
+      ],
+      "areas": [
+        "Photos",
+        "Polyglots",
+        "Training"
+      ]
+    },
+    {
+      "name": "Tristup Ghosh",
+      "profileUrl": "https://profiles.wordpress.org/tristup/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "Bengali",
+        "English",
+        "Hindi"
+      ],
+      "areas": [
+        "CLI",
+        "Photos",
+        "Plugins",
+        "Support",
+        "Themes",
+        "Training"
+      ]
+    },
+    {
+      "name": "Uttkrista Chhetri",
+      "profileUrl": "https://profiles.wordpress.org/chhetriuttkrista/",
+      "countries": [
+        "Nepal"
+      ],
+      "languages": [
+        "English",
+        "Nepali"
+      ],
+      "areas": [
+        "Photos",
+        "Polyglots",
+        "Community",
+        "Support",
+        "Documentation"
+      ]
+    },
+    {
+      "name": "Vagelis Papaioannou",
+      "profileUrl": "https://profiles.wordpress.org/eboxnet/",
+      "countries": [
+        "Greece"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Community",
+        "Core",
+        "Meta",
+        "Photos",
+        "Plugins",
+        "Polyglots",
+        "Support",
+        "Test",
+        "Themes"
+      ]
+    },
+    {
+      "name": "Valentin Vesa",
+      "profileUrl": "https://profiles.wordpress.org/tinuzzo",
+      "countries": [
+        "Romania"
+      ],
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Photos",
+        "Marketing",
+        "Polyglots",
+        "Community"
+      ]
+    },
+    {
+      "name": "Vanessa Alexandra Prado Baltodano",
+      "profileUrl": "https://profiles.wordpress.org/potencialconsulting/",
+      "countries": [
+        "Nicaragua"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "areas": []
+    },
+    {
+      "name": "Vedansh Mishra",
+      "profileUrl": "https://profiles.wordpress.org/sheldorofazeroth/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "areas": [
+        "Core",
+        "Core AI"
+      ]
+    },
+    {
+      "name": "Vidushi Gupta",
+      "profileUrl": "https://profiles.wordpress.org/vidugupta/",
+      "countries": [
+        "India"
+      ],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "areas": [
+        "Core"
+      ]
+    }
+  ]
+}

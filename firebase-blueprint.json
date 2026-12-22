@@ -1,0 +1,125 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "User Profile & Stage Progress",
+      "description": "Stores a signed-in student's profile, track, checklist progress, study hours, and admin-controlled sequential stage access.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the user (immutable).",
+          "maxLength": 128
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name shown in header and admin panel.",
+          "maxLength": 120
+        },
+        "photoURL": {
+          "type": "string",
+          "description": "Avatar URL from auth provider.",
+          "maxLength": 2048
+        },
+        "role": {
+          "type": "string",
+          "description": "Account role ('student' on self-create; only admin may change).",
+          "maxLength": 20
+        },
+        "track": {
+          "type": "string",
+          "description": "Selected WordPress Credits track ('50' or '150').",
+          "maxLength": 10
+        },
+        "unlockedStage": {
+          "type": "number",
+          "description": "Highest sequential stage unlocked by admin (1 to 4). Starts at 1 on create; only admin may update."
+        },
+        "pendingStage": {
+          "type": "number",
+          "description": "Next stage requested by student for admin approval (0 means none, 2..4 means requested)."
+        },
+        "requestNote": {
+          "type": "string",
+          "description": "Optional note or evidence link sent with unlock request.",
+          "maxLength": 1000
+        },
+        "hoursLogged": {
+          "type": "number",
+          "description": "Total hours logged across tasks (0 to 1000)."
+        },
+        "readModules": {
+          "type": "object",
+          "description": "Map of moduleId to boolean indicating study guides marked read."
+        },
+        "checks": {
+          "type": "object",
+          "description": "Map of checklist itemId to boolean completion status."
+        },
+        "hours": {
+          "type": "object",
+          "description": "Map of checklist itemId to numeric hours spent."
+        },
+        "updatedAt": {
+          "type": "timestamp",
+          "description": "Server timestamp of last update."
+        }
+      },
+      "required": ["uid", "displayName", "role", "track", "unlockedStage", "pendingStage", "hoursLogged", "updatedAt"]
+    },
+    "StudyModule": {
+      "title": "Study Module",
+      "description": "Reading material and official links assigned to a sequential learning stage (managed by admin).",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Module identifier.",
+          "maxLength": 100
+        },
+        "stage": {
+          "type": "number",
+          "description": "Stage number (1 to 4)."
+        },
+        "order": {
+          "type": "number",
+          "description": "Display order within stage."
+        },
+        "readMinutes": {
+          "type": "number",
+          "description": "Estimated reading time in minutes (1 to 240)."
+        },
+        "title": {
+          "type": "object",
+          "description": "Localized title map (en, fa, es, etc.)."
+        },
+        "summary": {
+          "type": "object",
+          "description": "Localized short summary map."
+        },
+        "body": {
+          "type": "object",
+          "description": "Localized Markdown study guide content."
+        },
+        "resources": {
+          "type": "array",
+          "description": "Optional list of official links ({ label, url })."
+        },
+        "updatedAt": {
+          "type": "timestamp",
+          "description": "Server timestamp of last update."
+        }
+      },
+      "required": ["id", "stage", "order", "readMinutes", "title", "summary", "body", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "Per-user WordPress Credits progress and sequential stage access permissions."
+    },
+    "/modules/{moduleId}": {
+      "schema": "StudyModule",
+      "description": "Admin-managed study content modules for each stage."
+    }
+  }
+}

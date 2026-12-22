@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-22T00:00:00Z",
+  "modules": [
+    {
+      "id": "stage1_welcome",
+      "stage": 1,
+      "order": 1,
+      "readMinutes": 6,
+      "title": {
+        "en": "Welcome to WordPress Credits & Open Source Basics",
+        "fa": "خوش‌آمدگویی به وردپرس کردیتس و مبانی متن‌باز",
+        "es": "Bienvenida a WordPress Credits y fundamentos de código abierto"
+      },
+      "summary": {
+        "en": "Understand how WordPress Credits works, the difference between WordPress.org and WordPress.com, and how open source communities collaborate.",
+        "fa": "آشنایی با نحوه کار وردپرس کردیتس، تفاوت WordPress.org و WordPress.com و اصول همکاری در پروژه‌های متن‌باز.",
+        "es": "Comprende cómo funciona WordPress Credits, la diferencia entre WordPress.org y WordPress.com y cómo colaboran las comunidades de código abierto."
+      },
+      "body": {
+        "en": "### What is WordPress Credits?\nWordPress Credits is an educational program that helps students contribute to the real open source WordPress project while building practical portfolio experience.\n\n### WordPress.org vs WordPress.com\n- **WordPress.org** is the free, open source software managed by the community.\n- **WordPress.com** is a hosted commercial platform built on top of WordPress.\n- All program contributions happen on **WordPress.org** (`make.wordpress.org`, `learn.wordpress.org`, WordPress.tv, Photos Directory, and more).\n\n### Communication Rules\n1. Use **Slack** (`#wpcredits` and your Mentor DM) and **Email** only for program communication.\n2. Expected response time: students reply within 48–72 hours; mentors reply within 24 hours on weekdays.\n3. Always note your **WordPress.org username without the `@` symbol**.\n\n### Action Before Next Stage\n- Create your WordPress.org profile.\n- Join WordPress global Slack and post your intro message in `#wpcredits`.\n- Complete the Open Source Basics course on Learn WordPress.",
+        "fa": "### وردپرس کردیتس چیست؟\nوردپرس کردیتس یک برنامه آموزشی است که به دانشجویان کمک می‌کند به‌صورت واقعی در پروژه متن‌باز وردپرس مشارکت کنند و تجربه عملی بسازند.\n\n### تفاوت WordPress.org و WordPress.com\n- **WordPress.org** نرم‌افزار رایگان و متن‌باز است که توسط جامعه کاربری مدیریت می‌شود.\n- **WordPress.com** یک پلتفرم میزبانی تجاری است.\n- تمام مشارکت‌های این برنامه در **WordPress.org** انجام می‌شود.\n\n### قوانین ارتباطی\n1. فقط از **Slack** (کانال `#wpcredits` و پیام مستقیم منتور) و **ایمیل** استفاده کنید.\n2. زمان پاسخ‌گویی: دانشجویان ظرف ۴۸ تا ۷۲ ساعت و منتورها ظرف ۲۴ ساعت در روزهای کاری.\n3. نام کاربری **WordPress.org** خود را همیشه **بدون علامت `@`** ثبت کنید.\n\n### اقدام قبل از مرحله بعد\n- پروفایل WordPress.org خود را بسازید.\n- وارد Slack جهانی شوید و پیام معرفی خود را در `#wpcredits` بفرستید.\n- دوره Open Source Basics را در Learn WordPress بگذرانید.",
+        "es": "### ¿Qué es WordPress Credits?\nWordPress Credits es un programa educativo que ayuda a estudiantes a contribuir al proyecto real de código abierto WordPress.\n\n### WordPress.org vs WordPress.com\n- **WordPress.org** es el software libre y de código abierto.\n- **WordPress.com** es una plataforma comercial de alojamiento.\n- Todas las contribuciones ocurren en **WordPress.org**.\n\n### Reglas de comunicación\n1. Usa únicamente **Slack** (`#wpcredits` y tu DM con el mentor) y **correo electrónico**.\n2. Respuesta esperada: estudiantes 48–72 horas; mentores 24 horas en días laborables.\n3. Escribe tu usuario de **WordPress.org sin el símbolo `@`**."
+      },
+      "resources": [
+        { "label": "Register on WordPress.org", "url": "https://login.wordpress.org/register" },
+        { "label": "Join WordPress Global Slack", "url": "https://make.wordpress.org/chat/" },
+        { "label": "Open Source Basics Course", "url": "https://learn.wordpress.org/course/open-source-basics-and-wordpress/" }
+      ]
+    },
+    {
+      "id": "stage2_community",
+      "stage": 2,
+      "order": 1,
+      "readMinutes": 7,
+      "title": {
+        "en": "Exploring WordPress Teams & Community Etiquette",
+        "fa": "آشنایی با تیم‌های وردپرس و آداب تعامل در جامعه",
+        "es": "Explorando equipos de WordPress y etiqueta comunitaria"
+      },
+      "summary": {
+        "en": "Learn how decisions are made in WordPress, how to communicate respectfully across cultures, and how to pick the right contribution team.",
+        "fa": "یاد بگیرید تصمیم‌گیری در وردپرس چگونه انجام می‌شود، چگونه محترمانه تعامل کنید و چطور تیم مشارکت مناسب را انتخاب نمایید.",
+        "es": "Aprende cómo se toman decisiones en WordPress, cómo comunicarte con respeto y cómo elegir el equipo adecuado."
+      },
+      "body": {
+        "en": "### How Decisions Are Made\nWordPress uses open discussion, consensus, and transparent proposals published on team P2 blogs. Avoid private backchannels — post questions in public team channels so everyone can learn.\n\n### Beginner-Friendly Teams\n- **Polyglots**: Translate WordPress core, plugins, themes, and documentation into your native language.\n- **WordPress.tv**: Add subtitles to WordCamp talks and educational videos.\n- **Photos Directory**: Submit original high-quality photography under CC0 license.\n- **Core & Testing**: Test upcoming releases directly in WordPress Playground without local setup.\n- **Documentation & Training**: Improve handbooks or review Learn WordPress lessons.\n- **Accessibility & Community**: Review usability or help organize student events.\n\n### Choosing Your Track\n- **50 Hours (Condensed)**: Focus on one clear, well-scoped contribution project.\n- **150+ Hours (Full)**: Build a personal learning blog, publish regular progress updates (posts 1–8), join an event, and complete mid-course feedback.",
+        "fa": "### تصمیم‌گیری در وردپرس چگونه است؟\nوردپرس از گفت‌وگوی باز، اجماع و پیشنهادهای شفاف در وبلاگ‌های تیمی P2 استفاده می‌کند.\n\n### تیم‌های مناسب برای شروع\n- **Polyglots**: ترجمه هسته، افزونه‌ها، قالب‌ها و مستندات وردپرس.\n- **WordPress.tv**: زیرنویس‌گذاری ویدیوهای وردکمپ و آموزشی.\n- **Photos Directory**: ارسال عکس‌های باکیفیت و اختصاصی با مجوز CC0.\n- **Core & Testing**: تست نسخه‌های جدید وردپرس با WordPress Playground.\n- **Documentation & Training**: بهبود مستندات و دوره‌های Learn WordPress.\n- **Accessibility & Community**: بررسی دسترس‌پذیری یا کمک به برگزاری رویدادها.\n\n### انتخاب مسیر\n- **۵۰ ساعت (فشرده)**: تمرکز روی یک پروژه مشخص و کوتاه.\n- **۱۵۰+ ساعت (کامل)**: ساخت وبلاگ شخصی، انتشار ۸ گزارش پیشرفت، شرکت در یک رویداد و ثبت بازخورد میانی.",
+        "es": "### Cómo se toman decisiones\nWordPress utiliza discusión abierta y consenso en los blogs P2 de cada equipo.\n\n### Equipos recomendados\n- **Polyglots**: Traduce WordPress, plugins y documentación.\n- **WordPress.tv**: Subtitula charlas y videos.\n- **Photos Directory**: Envía fotografías originales bajo licencia CC0.\n- **Core & Testing**: Prueba versiones con WordPress Playground.\n- **Documentation & Training**: Mejora guías y lecciones."
+      },
+      "resources": [
+        { "label": "Explore Make WordPress Teams", "url": "https://make.wordpress.org/" },
+        { "label": "How Decisions Are Made Course", "url": "https://learn.wordpress.org/course/how-decisions-are-made-in-the-wordpress-project/" },
+        { "label": "Community Meeting Etiquette", "url": "https://learn.wordpress.org/course/community-meeting-etiquette/" }
+      ]
+    },
+    {
+      "id": "stage3_project",
+      "stage": 3,
+      "order": 1,
+      "readMinutes": 8,
+      "title": {
+        "en": "Executing Your Contribution Project & Avoiding Pitfalls",
+        "fa": "اجرای پروژه مشارکت و جلوگیری از خطاهای رایج",
+        "es": "Ejecutando tu proyecto de contribución y evitando errores comunes"
+      },
+      "summary": {
+        "en": "Define your Definition of Done, log your hours accurately, and avoid the most frequent #wpcredits blockers.",
+        "fa": "معیار اتمام کار (Definition of Done) را مشخص کنید، ساعات خود را دقیق ثبت نمایید و از مشکلات رایج جلوگیری کنید.",
+        "es": "Define tu criterio de finalización, registra tus horas y evita los bloqueos más frecuentes."
+      },
+      "body": {
+        "en": "### Define Your Scope\nYour project must connect to a real WordPress team goal — a personal portfolio or regular blog alone is not accepted. Confirm your **Definition of Done** with your mentor before investing dozens of hours.\n\n### Tracking Your Progress\n- Log hours directly in your checklist as you work.\n- Take screenshots or save public links (translation stats, merged tickets, approved photos, published subtitles).\n- For 150h+ students, publish short regular progress updates on your personal website.\n\n### Common Pitfalls to Avoid\n- **WordPress.tv “Invalid form data”**: Remove the `@` symbol from your username field.\n- **Slow translation reviews**: Coordinate early with your local Polyglots GTE on Slack.\n- **Stuck or confused**: Share your screen during your weekly mentor check-in to unblock quickly.",
+        "fa": "### تعریف محدوده پروژه\nپروژه شما باید به هدف واقعی یکی از تیم‌های وردپرس متصل باشد. قبل از شروع جدی، **Definition of Done** خود را با منتور تایید کنید.\n\n### پیگیری پیشرفت\n- ساعات صرف‌شده را مستقیماً در چک‌لیست ثبت کنید.\n- لینک‌های عمومی یا اسکرین‌شات مشارکت‌های خود را ذخیره نمایید.\n- در مسیر ۱۵۰+ ساعت، گزارش‌های منظم در سایت شخصی منتشر کنید.\n\n### خطاهای رایج\n- **خطای Invalid form data در WordPress.tv**: علامت `@` را از ابتدای نام کاربری حذف کنید.\n- **تاخیر در تایید ترجمه‌ها**: زودتر با GTE تیم زبان خود در Slack هماهنگ شوید.\n- **سردرگمی در شروع**: در جلسه هفتگی منتور صفحه خود را به اشتراک بگذارید.",
+        "es": "### Define el alcance\nTu proyecto debe estar vinculado a un objetivo real de un equipo de WordPress.\n\n### Seguimiento\n- Registra tus horas en la lista interactiva.\n- Guarda enlaces públicos y capturas de tus contribuciones.\n\n### Errores comunes\n- **Error de formulario en WordPress.tv**: Elimina el símbolo `@` de tu usuario.\n- **Revisión lenta de traducciones**: Coordina pronto con tu GTE local en Slack."
+      },
+      "resources": [
+        { "label": "WordPress Playground", "url": "https://playground.wordpress.net/release" },
+        { "label": "Developer Track Course", "url": "https://learn.wordpress.org/course/wordpress-credits-developer-track/" },
+        { "label": "Contributor Toolkit on GitHub", "url": "https://github.com/WordPress/contributor-toolkit" }
+      ]
+    },
+    {
+      "id": "stage4_wrapup",
+      "stage": 4,
+      "order": 1,
+      "readMinutes": 5,
+      "title": {
+        "en": "Wrap-up Presentation, Final Feedback & Certificate",
+        "fa": "ارائه نهایی، فرم بازخورد و دریافت گواهی",
+        "es": "Presentación final, retroalimentación y certificado"
+      },
+      "summary": {
+        "en": "Prepare a crisp wrap-up presentation, submit the exact feedback email from your tracking link, and claim your WordPress Credits certificate.",
+        "fa": "ارائه جمع‌بندی خود را آماده کنید، فرم بازخورد را با ایمیل دقیق لینک پیگیری پر نمایید و گواهی خود را دریافت کنید.",
+        "es": "Prepara tu presentación final, envía el formulario con el correo exacto y obtén tu certificado."
+      },
+      "body": {
+        "en": "### Wrap-up Presentation Tips\nKeep your presentation focused (5–7 minutes):\n1. Who you are and which track/team you joined.\n2. What you built or contributed (show real links and numbers).\n3. Challenges you solved and what you learned.\n4. Your next step in WordPress open source!\n\n### Final Feedback Form Rules\n- Enter the **exact email** from your personal tracking link (all lowercase, zero typos).\n- A mismatched email is the #1 reason certificates remain locked.\n\n### Progress Stuck at 96%?\nDon't panic! That usually means your certificate request is pending manual review. Verify your feedback email and message your mentor on Slack.",
+        "fa": "### نکات ارائه نهایی\nارائه خود را کوتاه و شفاف نگه دارید (۵ تا ۷ دقیقه):\n1. معرفی کوتاه، مسیر و تیم انتخابی.\n2. کارهایی که انجام دادید (با لینک‌ها و آمار واقعی).\n3. چالش‌هایی که حل کردید و چیزهایی که یاد گرفتید.\n4. قدم بعدی شما در جامعه متن‌باز وردپرس.\n\n### قوانین فرم بازخورد نهایی\n- دقیقاً **همان ایمیلی** را وارد کنید که در لینک پیگیری شما ثبت شده است (حروف کوچک و بدون غلط املایی).\n\n### پیشرفت روی ۹۶٪ متوقف شده؟\nطبیعی است! این حالت معمولاً به معنای در انتظار بررسی بودن درخواست گواهی شماست.",
+        "es": "### Consejos para la presentación final\nMantén la presentación breve (5–7 minutos): quién eres, qué contribuiste, qué aprendiste y tus próximos pasos.\n\n### Reglas del formulario final\n- Usa el **correo exacto** de tu enlace de seguimiento (en minúsculas y sin errores).\n\n### ¿Progreso bloqueado en 96%?\nNormalmente significa que tu certificado está pendiente de revisión."
+      },
+      "resources": [
+        { "label": "Program Handbook", "url": "https://make.wordpress.org/community/handbook/education/credits/" },
+        { "label": "Mentor Guide", "url": "https://make.wordpress.org/community/handbook/education/credits/mentor-guide/" }
+      ]
+    }
+  ]
+}

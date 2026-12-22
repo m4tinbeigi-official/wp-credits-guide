@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WordPress Credits — Multilingual Student Guide</title>
-  <meta name="description" content="Interactive onboarding checklist, 50h vs 150h+ comparison, starter teams, troubleshooting tips, and Slack intro template for WordPress Credits students in multiple languages." />
+  <meta name="description" content="Interactive onboarding checklist, sequential learning stages, study guides, GitHub login, admin approval workflow, and 11-language support for WordPress Credits students." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -22,17 +22,36 @@
       </a>
 
       <nav class="header-nav" aria-label="Main navigation">
+        <a href="#stages" data-i18n="navStages">Stages &amp; Study</a>
         <a href="#checklist" data-i18n="navChecklist">Checklist</a>
         <a href="#compare" data-i18n="navCompare">50h vs 150h+</a>
         <a href="#teams" data-i18n="navTeams">Teams</a>
         <a href="#pitfalls" data-i18n="navPitfalls">Tips &amp; Fixes</a>
         <a href="#perks" data-i18n="navPerks">Perks</a>
+        <a href="#mentors" data-i18n="navMentors">Mentors</a>
+        <a href="#admin-panel" id="nav-admin-link" class="nav-admin hidden" data-i18n="navAdmin">Admin</a>
       </nav>
 
-      <div class="lang-switcher" role="group" aria-label="Language switcher">
-        <button type="button" class="lang-btn active" data-lang="fa">فارسی</button>
-        <button type="button" class="lang-btn" data-lang="en">EN</button>
-        <button type="button" class="lang-btn" data-lang="es">ES</button>
+      <div class="header-controls">
+        <label class="lang-select-wrap" aria-label="Language">
+          <select id="lang-select" class="lang-select" aria-label="Select language"></select>
+        </label>
+
+        <div id="auth-controls" class="auth-controls">
+          <button type="button" id="open-login-btn" class="btn btn-primary btn-sm">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.4-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/>
+            </svg>
+            <span data-i18n="loginBtn">Sign in with GitHub</span>
+          </button>
+
+          <div id="user-badge" class="user-badge hidden">
+            <img id="user-avatar" src="" alt="" width="26" height="26" />
+            <span id="user-name" class="user-name"></span>
+            <span id="admin-chip" class="chip chip-admin hidden" data-i18n="adminBadge">Admin</span>
+            <button type="button" id="logout-btn" class="text-btn" data-i18n="logoutBtn">Sign out</button>
+          </div>
+        </div>
       </div>
     </div>
   </header>
@@ -44,10 +63,11 @@
         <div class="hero-content">
           <h1 data-i18n="heroTitle">Your first step into WordPress open source.</h1>
           <p class="hero-lead" data-i18n="heroLead">
-            A practical, multilingual student handbook for the WordPress Credits program — with an interactive checklist, track comparison, starter teams, and real troubleshooting tips from #wpcredits.
+            A practical, multilingual student handbook for the WordPress Credits program — with sequential learning stages, study guides, an interactive checklist, and admin-approved progression.
           </p>
           <div class="hero-actions">
-            <a href="#checklist" class="btn btn-primary" data-i18n="ctaChecklist">Start checklist</a>
+            <a href="#stages" class="btn btn-primary" data-i18n="navStages">Stages &amp; Study</a>
+            <a href="#checklist" class="btn btn-secondary" data-i18n="ctaChecklist">Start checklist</a>
             <a href="#intro-gen" class="btn btn-secondary" data-i18n="ctaIntro">Slack intro template</a>
           </div>
         </div>
@@ -59,13 +79,150 @@
       </div>
     </section>
 
+    <!-- Guest Sign-in Banner -->
+    <section id="guest-banner" class="guest-banner">
+      <div class="container guest-banner-inner">
+        <div>
+          <strong data-i18n="guestBannerTitle">Sign in with your GitHub account to save your progress</strong>
+          <p data-i18n="guestBannerDesc">Progress through the stages one by one, read study guides, and request admin approval to unlock the next stage.</p>
+        </div>
+        <button type="button" id="banner-login-btn" class="btn btn-primary btn-sm" data-i18n="loginBtn">Sign in with GitHub</button>
+      </div>
+    </section>
+
+    <!-- Sequential Learning Stages & Study Content -->
+    <section id="stages" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="stagesTitle">Sequential Learning Stages</h2>
+            <p class="section-desc" data-i18n="stagesDesc">Complete each stage's study material and checklist, then request Admin approval to unlock the next stage.</p>
+          </div>
+          <div id="student-stage-summary" class="stage-summary-pill"></div>
+        </div>
+
+        <div id="stages-grid" class="stages-grid"></div>
+      </div>
+    </section>
+
+    <!-- Admin Panel (visible only to admins) -->
+    <section id="admin-panel" class="section section-admin hidden">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="chip chip-admin" data-i18n="adminBadge">Admin</span>
+            <h2 data-i18n="adminTitle">Admin Panel — Student Access &amp; Study Content</h2>
+            <p class="section-desc" data-i18n="adminDesc">Review student unlock requests, grant access to the next stage, and manage study modules stored in your repository.</p>
+          </div>
+          <div class="admin-head-actions">
+            <button type="button" id="admin-refresh-btn" class="btn btn-secondary btn-sm" data-i18n="adminRefreshBtn">Refresh</button>
+            <button type="button" id="admin-export-btn" class="btn btn-secondary btn-sm" data-i18n="adminExportJsonBtn">Export JSON</button>
+            <button type="button" id="admin-save-repo-btn" class="btn btn-primary btn-sm" data-i18n="adminSaveRepoBtn">Save to GitHub Repo</button>
+          </div>
+        </div>
+
+        <div id="admin-token-notice" class="notice-bar hidden" data-i18n="adminTokenNotice">
+          To save changes directly to GitHub (data/students.json &amp; data/content.json), sign in as admin with a GitHub token that has repository write scope.
+        </div>
+        <div id="admin-feedback" class="admin-feedback" role="status" aria-live="polite"></div>
+
+        <div class="tabs-bar" role="tablist">
+          <button type="button" class="tab-btn active" data-admin-tab="students" data-i18n="adminTabStudents">Students &amp; Access</button>
+          <button type="button" class="tab-btn" data-admin-tab="requests" id="admin-tab-requests-btn">
+            <span data-i18n="adminTabRequests">Pending Requests</span>
+            <span id="requests-count-badge" class="count-badge hidden">0</span>
+          </button>
+          <button type="button" class="tab-btn" data-admin-tab="content" data-i18n="adminTabContent">Study Content</button>
+        </div>
+
+        <!-- Tab 1: Students & Access -->
+        <div id="admin-tab-students" class="admin-tab-pane">
+          <form id="admin-add-student-form" class="inline-form">
+            <input type="text" id="admin-new-student-login" placeholder="GitHub username (e.g. sara-dev)" required />
+            <select id="admin-new-student-track">
+              <option value="50">50 Hours</option>
+              <option value="150" selected>150+ Hours</option>
+            </select>
+            <button type="submit" class="btn btn-primary btn-sm" data-i18n="adminAddStudentBtn">Add Student</button>
+          </form>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th data-i18n="adminColUser">Student</th>
+                  <th data-i18n="adminColTrack">Track</th>
+                  <th data-i18n="adminColStage">Unlocked Stage</th>
+                  <th data-i18n="adminColHours">Hours</th>
+                  <th data-i18n="adminColActions">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admin-students-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab 2: Pending Issue Requests -->
+        <div id="admin-tab-requests" class="admin-tab-pane hidden">
+          <div id="admin-requests-list" class="requests-list"></div>
+        </div>
+
+        <!-- Tab 3: Study Content Manager -->
+        <div id="admin-tab-content" class="admin-tab-pane hidden">
+          <div class="admin-content-grid">
+            <div id="admin-modules-list" class="modules-list"></div>
+
+            <form id="admin-module-form" class="card-form">
+              <h3 data-i18n="adminAddModuleBtn">Add Study Module</h3>
+              <input type="hidden" id="mod-id" />
+              <div class="form-row-2">
+                <label>
+                  <span data-i18n="adminModuleStage">Stage</span>
+                  <select id="mod-stage">
+                    <option value="1">Stage 1</option>
+                    <option value="2">Stage 2</option>
+                    <option value="3">Stage 3</option>
+                    <option value="4">Stage 4</option>
+                  </select>
+                </label>
+                <label>
+                  <span data-i18n="adminModuleMinutes">Read time (minutes)</span>
+                  <input type="number" id="mod-minutes" min="1" max="120" value="5" />
+                </label>
+              </div>
+              <label>
+                <span data-i18n="adminModuleTitleEn">Title (English)</span>
+                <input type="text" id="mod-title-en" required placeholder="e.g. How to translate WordPress plugins" />
+              </label>
+              <label>
+                <span data-i18n="adminModuleTitleFa">Title (Persian - optional)</span>
+                <input type="text" id="mod-title-fa" dir="rtl" placeholder="مثلاً آموزش ترجمه افزونه‌های وردپرس" />
+              </label>
+              <label>
+                <span data-i18n="adminModuleSummaryEn">Summary (English)</span>
+                <input type="text" id="mod-summary-en" required placeholder="Short 1-2 sentence overview" />
+              </label>
+              <label>
+                <span data-i18n="adminModuleBodyEn">Content / Reading Material (Markdown)</span>
+                <textarea id="mod-body-en" rows="6" required placeholder="### Heading&#10;Write your lesson content here..."></textarea>
+              </label>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-sm" data-i18n="adminSaveModuleBtn">Save Module</button>
+                <button type="button" id="mod-reset-btn" class="btn btn-secondary btn-sm">Clear</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Interactive Checklist -->
-    <section id="checklist" class="section">
+    <section id="checklist" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <div>
             <h2 data-i18n="checklistTitle">Interactive Student Checklist</h2>
-            <p class="section-desc" data-i18n="checklistDesc">Choose your program track and check off each step as you go. Your progress is saved automatically in your browser.</p>
+            <p class="section-desc" data-i18n="checklistDesc">Pick your track and check off each step as you go. Your progress is saved automatically in your browser.</p>
           </div>
           <div class="track-switcher" role="tablist" aria-label="Program track">
             <button type="button" class="track-btn" role="tab" aria-selected="false" data-track="50" id="track-btn-50" data-i18n="track50Label">50 Hours</button>
@@ -91,7 +248,7 @@
     </section>
 
     <!-- Track Comparison Table -->
-    <section id="compare" class="section section-alt">
+    <section id="compare" class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -117,7 +274,7 @@
     </section>
 
     <!-- Starter Teams -->
-    <section id="teams" class="section">
+    <section id="teams" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <div>
@@ -131,7 +288,7 @@
     </section>
 
     <!-- Real Pitfalls & Troubleshooting -->
-    <section id="pitfalls" class="section section-alt">
+    <section id="pitfalls" class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -145,7 +302,7 @@
     </section>
 
     <!-- Sponsored Perks -->
-    <section id="perks" class="section">
+    <section id="perks" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <div>
@@ -170,7 +327,7 @@
     </section>
 
     <!-- Slack Intro Generator -->
-    <section id="intro-gen" class="section section-alt">
+    <section id="intro-gen" class="section">
       <div class="container">
         <div class="section-head">
           <div>
@@ -219,6 +376,41 @@
         </div>
       </div>
     </section>
+
+    <!-- Official WordPress Credits Mentors Directory -->
+    <section id="mentors" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="mentorsTitle">Official WordPress Credits Mentors</h2>
+            <p class="section-desc" data-i18n="mentorsDesc">Complete alphabetical directory of active WordPress Credits mentors sorted by first and last name.</p>
+          </div>
+          <div class="mentors-toolbar">
+            <input type="search" id="mentors-search" class="mentors-search" placeholder="Search name, country, language, or team..." aria-label="Search mentors" />
+            <span id="mentors-count" class="stage-summary-pill">118 mentors</span>
+          </div>
+        </div>
+
+        <div class="table-wrap mentors-table-wrap">
+          <table class="data-table mentors-table">
+            <thead>
+              <tr>
+                <th class="col-num">#</th>
+                <th data-i18n="colMentorName">Full Name</th>
+                <th data-i18n="colCountry">Country</th>
+                <th data-i18n="colLanguages">Languages</th>
+                <th data-i18n="colAreas">Contribution Areas</th>
+              </tr>
+            </thead>
+            <tbody id="mentors-tbody"></tbody>
+          </table>
+        </div>
+
+        <p class="field-hint mentors-source">
+          Source: <a href="https://make.wordpress.org/community/handbook/education/credits/#mentors" target="_blank" rel="noopener">Make WordPress Community — Official Mentors Directory ↗</a>
+        </p>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -245,7 +437,112 @@
     </div>
   </footer>
 
+  <!-- GitHub Login Modal -->
+  <div id="auth-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-backdrop" data-close-modal="auth-modal"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="auth-modal-title" data-i18n="authModalTitle">Sign in with GitHub</h3>
+        <button type="button" class="modal-close" data-close-modal="auth-modal" aria-label="Close">&times;</button>
+      </div>
+      <p class="modal-desc" data-i18n="authModalDesc">Your progress, hours, and unlocked stages are linked to your GitHub account.</p>
+
+      <div id="firebase-google-wrap" class="oauth-wrap">
+        <button type="button" id="firebase-google-login-btn" class="btn btn-primary btn-block">
+          Continue with Google (Firestore DB)
+        </button>
+        <div class="divider"><span>or</span></div>
+      </div>
+
+      <div id="oauth-btn-wrap" class="oauth-wrap hidden">
+        <button type="button" id="oauth-login-btn" class="btn btn-primary btn-block" data-i18n="authOAuthBtn">Continue with GitHub OAuth</button>
+        <div class="divider"><span>or</span></div>
+      </div>
+
+      <div class="tabs-bar compact">
+        <button type="button" class="tab-btn active" data-auth-tab="username" data-i18n="authUsernameTab">GitHub Username (Quick)</button>
+        <button type="button" class="tab-btn" data-auth-tab="token" data-i18n="authTokenTab">GitHub Token (Verified)</button>
+      </div>
+
+      <form id="auth-username-form" class="modal-form">
+        <label>
+          <span data-i18n="authUsernameLabel">Your GitHub Username</span>
+          <input type="text" id="auth-username-input" placeholder="e.g. octocat" required autocomplete="username" />
+        </label>
+        <p class="field-hint" data-i18n="authUsernameHint">No token needed to browse, read study guides, and save progress locally. You can submit unlock requests via GitHub Issues.</p>
+        <p id="auth-error-user" class="form-error"></p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" data-close-modal="auth-modal" data-i18n="authCancelBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary" data-i18n="authSubmitBtn">Sign in</button>
+        </div>
+      </form>
+
+      <form id="auth-token-form" class="modal-form hidden">
+        <label>
+          <span data-i18n="authTokenLabel">Personal Access Token (classic or fine-grained)</span>
+          <input type="password" id="auth-token-input" placeholder="ghp_... or github_pat_..." required autocomplete="off" />
+        </label>
+        <p class="field-hint" data-i18n="authTokenHint">Verified directly with api.github.com/user. Stored only in your browser. Required for Admin actions &amp; direct Issue submissions.</p>
+        <p id="auth-error-token" class="form-error"></p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" data-close-modal="auth-modal" data-i18n="authCancelBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary" data-i18n="authSubmitBtn">Sign in</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Study Guide Reader Modal -->
+  <div id="reader-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="reader-title">
+    <div class="modal-backdrop" data-close-modal="reader-modal"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <span id="reader-stage-badge" class="chip"></span>
+          <h3 id="reader-title"></h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="reader-modal" aria-label="Close">&times;</button>
+      </div>
+      <div id="reader-meta" class="reader-meta"></div>
+      <div id="reader-body" class="reader-body"></div>
+      <div id="reader-resources" class="reader-resources"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" data-close-modal="reader-modal" data-i18n="closeBtn">Close</button>
+        <button type="button" id="reader-mark-read-btn" class="btn btn-primary" data-i18n="markReadBtn">Mark as Read</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Request Next Stage Modal -->
+  <div id="request-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="request-modal-title">
+    <div class="modal-backdrop" data-close-modal="request-modal"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="request-modal-title"></h3>
+        <button type="button" class="modal-close" data-close-modal="request-modal" aria-label="Close">&times;</button>
+      </div>
+      <p class="modal-desc" data-i18n="submitRequestDesc">Send your progress to the admin so they can review and unlock the next stage for your account.</p>
+      <form id="request-stage-form" class="modal-form">
+        <input type="hidden" id="request-target-stage" />
+        <label>
+          <span data-i18n="requestNotesPlaceholder">Optional note or link to your completed work...</span>
+          <textarea id="request-notes-input" rows="4" placeholder="Links to your WordPress.org profile, Slack intro, screenshots, etc."></textarea>
+        </label>
+        <p id="request-feedback" class="form-feedback"></p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" data-close-modal="request-modal" data-i18n="closeBtn">Close</button>
+          <button type="submit" class="btn btn-primary" data-i18n="submitRequestBtn">Send Request via GitHub</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
   <script src="i18n.js"></script>
+  <script src="i18n-extra.js"></script>
+  <script src="auth-storage.js"></script>
+  <script type="module" src="firebase-service.js"></script>
+  <script src="mentors.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

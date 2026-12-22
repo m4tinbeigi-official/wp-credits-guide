@@ -1,35 +1,37 @@
 # WordPress Credits — Multilingual Student Guide
 
-A lightweight, zero-build **GitHub Pages** handbook and interactive checklist for **WordPress Credits** students (both **50-hour** and **150+ hour** tracks), curated by `@matinbeigi`.
+A lightweight, zero-build **GitHub Pages** learning portal and interactive checklist for **WordPress Credits** students (both **50-hour** and **150+ hour** tracks), curated by `@m4tinbeigi-official`.
 
 ## Features
-- **Multilingual with automatic RTL/LTR switching:** Persian (`fa`), English (`en`), and Spanish (`es`) built in.
-- **Interactive checklist (`50h` vs `150h+`):** Progress is saved automatically in `localStorage`.
-- **Official track comparison table:** Highlights every difference between the 50-hour and 150+ hour programs.
-- **Starter contribution teams:** Direct links to Polyglots, WordPress.tv, Photos, Core/Developer Track, Documentation, Training, Community, and Accessibility.
-- **Real `#wpcredits` troubleshooting tips:** Prevents common pitfalls (like the `@` username error on WordPress.tv subtitle uploads, translation review bottlenecks, and 96% certificate pending status).
-- **Sponsor perks & ready-to-post Slack intro generator.**
+- **Default English + 10 Major World Languages (11 Total):** `en` (default), `es`, `fa` (RTL), `zh`, `hi`, `ar` (RTL), `fr`, `pt`, `ru`, `de`, and `ja` — with automatic RTL/LTR switching.
+- **GitHub Sign-In:**
+  - **Quick GitHub Username sign-in** (saves progress & reading status locally per user, submits stage requests via pre-filled GitHub Issues).
+  - **Verified GitHub Token sign-in** (verifies directly against `api.github.com/user`; enables direct Issue creation and Admin Panel writes).
+  - **Optional 1-click GitHub OAuth** (set `OAUTH_PROXY_URL` in `config.js` if you deploy an OAuth proxy worker).
+- **Sequential Learning Stages (Admin-Gated):** Students progress through Stages 1 → 4 one by one. Stages 2–4 stay locked until approved by the admin.
+- **Study Content Library & Reader:** Built-in Markdown study guides for each stage (`data/content.json`), with reading time estimates, official resource links, and "Mark as Read" tracking.
+- **Admin Panel (`@m4tinbeigi-official`):**
+  - View students and unlock/step back stages.
+  - Review and approve pending `[Stage Unlock Request]` GitHub Issues with one click.
+  - Create, edit, and delete study modules directly in the browser and save to `data/content.json` via the GitHub Contents API (or export JSON).
+- **Interactive Checklist, Track Comparison, Starter Teams, Pitfalls, Perks & Slack Intro Generator.**
+
+## How the Zero-Backend GitHub Pages Architecture Works
+1. **Student data & permissions** live in `data/students.json` inside the repository.
+2. **Study guides & lessons** live in `data/content.json` inside the repository.
+3. **Students** log in with GitHub, study their unlocked stage, track checklist tasks & hours (saved per GitHub username in `localStorage`), and click **Request Next Stage** to open a structured GitHub Issue (`stage-request`).
+4. **Admin** logs in with their GitHub username (`ADMIN_LOGINS` in `config.js`) and a GitHub Personal Access Token with repository `contents:write` (and `issues:write` to auto-close approved requests) permission. Clicking **Approve & Unlock** or **Save to GitHub Repo** commits directly to `data/students.json` / `data/content.json`.
+
+## Configuration
+Edit `config.js` to customize:
+- `REPO_OWNER` / `REPO_NAME` / `DEFAULT_BRANCH`
+- `ADMIN_LOGINS` (lowercase GitHub usernames with admin access)
+- `DEFAULT_LANG` (`"en"`)
+- `OAUTH_PROXY_URL` (optional)
+- `STAGES` and `LANGUAGES`
 
 ## Deploy on GitHub Pages
-1. Create a new public repository on GitHub (e.g. `wp-credits-guide`).
-2. Push the files in this directory to the `main` branch:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial WordPress Credits multilingual student guide"
-   git branch -M main
-   git remote add origin https://github.com/m4tinbeigi-official/wp-credits-guide.git
-   git push -u origin main
-   ```
-3. Go to **Repository → Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/ (root)`, then click **Save**.
-5. Your guide will be live at `https://m4tinbeigi-official.github.io/wp-credits-guide/`.
-
-## Adding a New Language
-1. Open `i18n.js` and copy the `en` object under a new language code (e.g. `bn`, `ro`, `id`, `it`).
-2. Set `dir: "rtl"` (for RTL languages like Arabic/Persian/Urdu) or `dir: "ltr"`.
-3. Add a matching button inside `.lang-switcher` in `index.html`:
-   ```html
-   <button type="button" class="lang-btn" data-lang="bn">বাংলা</button>
-   ```
-4. Commit and push — GitHub Pages updates automatically!
+1. Push all files to the `main` branch of your public GitHub repository.
+2. Go to **Repository → Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/ (root)`, then click **Save**.
+4. Visit `https://m4tinbeigi-official.github.io/wp-credits-guide/`.

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-22T00:00:00Z",
+  "students": {
+    "m4tinbeigi-official": {
+      "login": "m4tinbeigi-official",
+      "name": "Matin Beigi",
+      "avatarUrl": "https://github.com/m4tinbeigi-official.png?size=80",
+      "role": "admin",
+      "track": "150",
+      "unlockedStage": 4,
+      "pendingStage": null,
+      "completedStages": [1, 2, 3, 4],
+      "hoursLogged": 0,
+      "notes": "Program admin & mentor account",
+      "updatedAt": "2026-12-22T00:00:00Z"
+    }
+  }
+}
