@@ -430,6 +430,63 @@ a:hover {
   margin-top: 0.15rem;
 }
 
+.check-link {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: 0.2rem;
+}
+
+.check-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.hours-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.hours-input {
+  width: 56px;
+  padding: 0.22rem 0.35rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font: inherit;
+  font-size: 0.8rem;
+  text-align: center;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.hours-input:focus {
+  outline: 2px solid rgba(34, 113, 177, 0.25);
+  border-color: var(--wp-blue);
+  background: var(--surface);
+}
+
+.hours-unit {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.progress-stats {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.hours-total {
+  color: var(--wp-blue);
+  font-weight: 700;
+}
+
 /* Tables */
 .table-wrap {
   width: 100%;

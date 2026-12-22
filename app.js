@@ -3,6 +3,19 @@
   const STORAGE_LANG = "wpcredits_lang";
   const STORAGE_TRACK = "wpcredits_track";
   const STORAGE_CHECKS_PREFIX = "wpcredits_checks_";
+  const STORAGE_HOURS_PREFIX = "wpcredits_hours_";
+
+  const CHECKLIST_LINKS = {
+    ob_profile: { url: "https://login.wordpress.org/register", label: { fa: "ساخت پروفایل", en: "Register profile", es: "Crear perfil" } },
+    ob_slack: { url: "https://make.wordpress.org/chat/", label: { fa: "ورود به Slack", en: "Join Slack", es: "Unirse a Slack" } },
+    ob_oss: { url: "https://learn.wordpress.org/course/open-source-basics-and-wordpress/", label: { fa: "لینک دوره", en: "Open course", es: "Abrir curso" } },
+    ob_decisions: { url: "https://learn.wordpress.org/course/how-decisions-are-made-in-the-wordpress-project/", label: { fa: "لینک دوره", en: "Open course", es: "Abrir curso" } },
+    ob_conflict: { url: "https://learn.wordpress.org/course/basic-principles-of-conflict-resolution/", label: { fa: "لینک دوره", en: "Open course", es: "Abrir curso" } },
+    ob_etiquette: { url: "https://learn.wordpress.org/course/community-meeting-etiquette/", label: { fa: "لینک دوره", en: "Open course", es: "Abrir curso" } },
+    ob_voice: { url: "https://learn.wordpress.org/course/writing-in-the-wordpress-voice/", label: { fa: "لینک دوره", en: "Open course", es: "Abrir curso" } },
+    ob_user_level: { url: "https://learn.wordpress.org/course/beginner-wordpress-user/", label: { fa: "دوره کاربر مبتدی+", en: "User courses", es: "Cursos de usuario" } },
+    pr_teams: { url: "https://make.wordpress.org/", label: { fa: "مشاهده تیم‌ها", en: "Explore teams", es: "Ver equipos" } }
+  };
 
   let currentLang = localStorage.getItem(STORAGE_LANG) || "fa";
   if (!I18N[currentLang]) currentLang = "fa";
@@ -20,6 +33,18 @@
 
   function saveChecks(track, checks) {
     localStorage.setItem(STORAGE_CHECKS_PREFIX + track, JSON.stringify(checks));
+  }
+
+  function loadHours(track) {
+    try {
+      return JSON.parse(localStorage.getItem(STORAGE_HOURS_PREFIX + track) || "{}");
+    } catch {
+      return {};
+    }
+  }
+
+  function saveHours(track, hours) {
+    localStorage.setItem(STORAGE_HOURS_PREFIX + track, JSON.stringify(hours));
   }
 
   function applyStaticStrings(t) {
@@ -54,6 +79,22 @@
     });
   }
 
+  function updateHoursTotal(items, hours) {
+    const total = items.reduce((sum, item) => {
+      const val = parseFloat(hours[item.id]);
+      return sum + (Number.isFinite(val) && val > 0 ? val : 0);
+    }, 0);
+    const goal = currentTrack === "50" ? 50 : 150;
+    const rounded = Math.round(total * 10) / 10;
+    const label =
+      currentLang === "fa"
+        ? `ساعات ثبت‌شده: ${rounded} / ${goal} ساعت`
+        : currentLang === "es"
+        ? `Horas registradas: ${rounded} / ${goal} h`
+        : `Hours logged: ${rounded} / ${goal}h`;
+    document.getElementById("hours-total").textContent = label;
+  }
+
   function updateProgress(t, items, checks) {
     const total = items.length;
     const done = items.filter((item) => Boolean(checks[item.id])).length;
@@ -72,6 +113,8 @@
 
     const items = t.checklistItems.filter((item) => item.tracks.includes(currentTrack));
     const checks = loadChecks(currentTrack);
+    const hours = loadHours(currentTrack);
+    const unitLabel = currentLang === "fa" ? "س" : "h";
 
     ["onboarding", "project", "wrapup"].forEach((phaseKey) => {
       const phaseItems = items.filter((item) => item.phase === phaseKey);
@@ -87,6 +130,8 @@
 
       phaseItems.forEach((item) => {
         const li = document.createElement("li");
+        li.className = "check-row";
+
         const label = document.createElement("label");
         label.className = "check-item" + (checks[item.id] ? " done" : "");
 
@@ -113,9 +158,52 @@
           textWrap.appendChild(note);
         }
 
+        const linkMeta = CHECKLIST_LINKS[item.id];
+        if (linkMeta) {
+          const a = document.createElement("a");
+          a.className = "check-link";
+          a.href = linkMeta.url;
+          a.target = "_blank";
+          a.rel = "noopener";
+          a.textContent = (linkMeta.label[currentLang] || linkMeta.label.en) + " ↗";
+          a.addEventListener("click", (e) => e.stopPropagation());
+          textWrap.appendChild(a);
+        }
+
         label.appendChild(checkbox);
         label.appendChild(textWrap);
+
+        const hoursWrap = document.createElement("span");
+        hoursWrap.className = "hours-wrap";
+
+        const hoursInput = document.createElement("input");
+        hoursInput.type = "number";
+        hoursInput.min = "0";
+        hoursInput.step = "0.5";
+        hoursInput.className = "hours-input";
+        hoursInput.placeholder = "0";
+        hoursInput.title =
+          currentLang === "fa"
+            ? "ساعات صرف‌شده برای این مرحله"
+            : currentLang === "es"
+            ? "Horas dedicadas a esta tarea"
+            : "Hours spent on this task";
+        hoursInput.value = hours[item.id] ?? "";
+        hoursInput.addEventListener("input", () => {
+          hours[item.id] = hoursInput.value;
+          saveHours(currentTrack, hours);
+          updateHoursTotal(items, hours);
+        });
+
+        const unit = document.createElement("span");
+        unit.className = "hours-unit";
+        unit.textContent = unitLabel;
+
+        hoursWrap.appendChild(hoursInput);
+        hoursWrap.appendChild(unit);
+
         li.appendChild(label);
+        li.appendChild(hoursWrap);
         ul.appendChild(li);
       });
 
@@ -124,6 +212,7 @@
     });
 
     updateProgress(t, items, checks);
+    updateHoursTotal(items, hours);
   }
 
   function renderCompare(t) {
@@ -282,6 +371,7 @@
 
   document.getElementById("reset-progress").addEventListener("click", () => {
     localStorage.removeItem(STORAGE_CHECKS_PREFIX + currentTrack);
+    localStorage.removeItem(STORAGE_HOURS_PREFIX + currentTrack);
     renderChecklist(I18N[currentLang]);
   });
 
