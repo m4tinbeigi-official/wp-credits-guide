@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WordPress Credits — Multilingual Student Guide</title>
+  <meta name="description" content="Interactive onboarding checklist, 50h vs 150h+ comparison, starter teams, troubleshooting tips, and Slack intro template for WordPress Credits students in multiple languages." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="WordPress Credits Guide">
+        <svg class="brand-mark" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M4.2 9.4l4.1 11.2M12.2 10.1l3.3 9.7M19.8 9.2c-.3 1.2-1.8 6.4-3.1 10.5M6.9 9.4h2.5M11 10.1h2.4M17.2 9.2c.6-1.1 1.1-2.1 1.1-3.1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text" data-i18n="brandTitle">WordPress Credits Guide</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="#checklist" data-i18n="navChecklist">Checklist</a>
+        <a href="#compare" data-i18n="navCompare">50h vs 150h+</a>
+        <a href="#teams" data-i18n="navTeams">Teams</a>
+        <a href="#pitfalls" data-i18n="navPitfalls">Tips &amp; Fixes</a>
+        <a href="#perks" data-i18n="navPerks">Perks</a>
+      </nav>
+
+      <div class="lang-switcher" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" data-lang="fa">فارسی</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="es">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 data-i18n="heroTitle">Your first step into WordPress open source.</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            A practical, multilingual student handbook for the WordPress Credits program — with an interactive checklist, track comparison, starter teams, and real troubleshooting tips from #wpcredits.
+          </p>
+          <div class="hero-actions">
+            <a href="#checklist" class="btn btn-primary" data-i18n="ctaChecklist">Start checklist</a>
+            <a href="#intro-gen" class="btn btn-secondary" data-i18n="ctaIntro">Slack intro template</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Communication rules">
+          <h2 class="panel-title" data-i18n="rulesTitle">Golden Rules</h2>
+          <ul class="rules-list" id="rules-list"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Interactive Checklist -->
+    <section id="checklist" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="checklistTitle">Interactive Student Checklist</h2>
+            <p class="section-desc" data-i18n="checklistDesc">Choose your program track and check off each step as you go. Your progress is saved automatically in your browser.</p>
+          </div>
+          <div class="track-switcher" role="tablist" aria-label="Program track">
+            <button type="button" class="track-btn" role="tab" aria-selected="false" data-track="50" id="track-btn-50" data-i18n="track50Label">50 Hours</button>
+            <button type="button" class="track-btn active" role="tab" aria-selected="true" data-track="150" id="track-btn-150" data-i18n="track150Label">150+ Hours</button>
+          </div>
+        </div>
+
+        <div class="progress-bar-wrap" aria-live="polite">
+          <div class="progress-meta">
+            <span id="progress-label">0 / 0</span>
+            <button type="button" class="text-btn" id="reset-progress" data-i18n="resetProgress">Reset progress</button>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progress-fill" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <div id="checklist-container" class="phases-grid"></div>
+      </div>
+    </section>
+
+    <!-- Track Comparison Table -->
+    <section id="compare" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="compareTitle">50 Hours vs 150+ Hours Comparison</h2>
+            <p class="section-desc" data-i18n="compareDesc">Official lesson breakdown across both WordPress Credits tracks. Highlighted rows mark differences.</p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th data-i18n="colPhase">Phase</th>
+                <th data-i18n="colLesson">Lesson / Requirement</th>
+                <th class="col-check" data-i18n="col50">50 Hours</th>
+                <th class="col-check" data-i18n="col150">150+ Hours</th>
+              </tr>
+            </thead>
+            <tbody id="compare-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Starter Teams -->
+    <section id="teams" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="teamsTitle">Pick a Real Contribution Project</h2>
+            <p class="section-desc" data-i18n="teamsDesc">Your project must connect to a real WordPress team goal and help the community — a personal portfolio or regular blog alone is not accepted.</p>
+          </div>
+        </div>
+
+        <div class="teams-grid" id="teams-grid"></div>
+      </div>
+    </section>
+
+    <!-- Real Pitfalls & Troubleshooting -->
+    <section id="pitfalls" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="pitfallsTitle">Common Pitfalls &amp; Quick Fixes</h2>
+            <p class="section-desc" data-i18n="pitfallsDesc">Lessons learned from real students and mentors inside the #wpcredits Slack channel so you can avoid getting stuck.</p>
+          </div>
+        </div>
+
+        <div class="pitfalls-grid" id="pitfalls-grid"></div>
+      </div>
+    </section>
+
+    <!-- Sponsored Perks -->
+    <section id="perks" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="perksTitle">Official Student Perks &amp; Sponsors</h2>
+            <p class="section-desc" data-i18n="perksDesc">Ask your mentor or program contact if discount codes are available for your cohort.</p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th data-i18n="colCompany">Company</th>
+                <th data-i18n="colProduct">Product</th>
+                <th data-i18n="colOffer">Offer</th>
+              </tr>
+            </thead>
+            <tbody id="perks-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slack Intro Generator -->
+    <section id="intro-gen" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="introTitle">Ready-to-Post #wpcredits Intro</h2>
+            <p class="section-desc" data-i18n="introDesc">Fill in a few quick details and copy a friendly introduction message to post in #wpcredits on WordPress global Slack.</p>
+          </div>
+        </div>
+
+        <div class="intro-builder">
+          <form class="intro-form" id="intro-form" autocomplete="off">
+            <label>
+              <span data-i18n="fieldName">Your name</span>
+              <input type="text" id="input-name" placeholder="e.g. Sara Ahmadi" />
+            </label>
+            <label>
+              <span data-i18n="fieldCountry">Country / Language</span>
+              <input type="text" id="input-country" placeholder="e.g. Iran (Persian)" />
+            </label>
+            <label>
+              <span data-i18n="fieldBackground">School / Major (optional)</span>
+              <input type="text" id="input-bg" placeholder="e.g. Computer Engineering student" />
+            </label>
+            <label>
+              <span data-i18n="fieldTeam">Team / Interest</span>
+              <select id="input-team">
+                <option value="Polyglots (Translation)">Polyglots (Translation)</option>
+                <option value="Photos Directory">Photos Directory</option>
+                <option value="WordPress.tv Subtitles">WordPress.tv Subtitles</option>
+                <option value="Core / Testing">Core / Testing</option>
+                <option value="Documentation">Documentation</option>
+                <option value="Training">Training</option>
+                <option value="Community / Events">Community / Events</option>
+                <option value="Accessibility">Accessibility</option>
+              </select>
+            </label>
+          </form>
+
+          <div class="intro-preview">
+            <div class="preview-header">
+              <span data-i18n="previewLabel">Message preview (English for global #wpcredits)</span>
+              <button type="button" class="btn btn-primary btn-sm" id="copy-intro" data-i18n="copyBtn">Copy message</button>
+            </div>
+            <pre id="intro-output"></pre>
+            <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title" data-i18n="footerTitle">Official WordPress Credits Resources</p>
+        <ul class="footer-links">
+          <li><a href="https://make.wordpress.org/community/handbook/education/credits/" target="_blank" rel="noopener">Program Handbook</a></li>
+          <li><a href="https://make.wordpress.org/community/handbook/education/credits/mentor-guide/" target="_blank" rel="noopener">Mentor Guide</a></li>
+          <li><a href="https://learn.wordpress.org/course/wordpress-credits-developer-track/" target="_blank" rel="noopener">Developer Track</a></li>
+          <li><a href="https://playground.wordpress.net/release" target="_blank" rel="noopener">WordPress Playground</a></li>
+          <li><a href="https://make.wordpress.org/community/2026/12/18/wp-credits-eoy-update/" target="_blank" rel="noopener">2026 End of Year Update</a></li>
+          <li><a href="https://wordpress.org/news/2026/11/wp-credits-boost-translation/" target="_blank" rel="noopener">Translation Case Study (es_CR)</a></li>
+          <li><a href="https://github.com/WordPress/contributor-toolkit" target="_blank" rel="noopener">Contributor Toolkit</a></li>
+        </ul>
+      </div>
+      <div class="footer-meta">
+        <p data-i18n="footerCredit">Curated for multilingual WordPress Credits cohorts by @matinbeigi.</p>
+        <p class="footer-note" data-i18n="footerNote">Want to add your language? Edit i18n.js and open a pull request on GitHub.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
