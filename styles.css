@@ -1497,3 +1497,49 @@ html[dir="rtl"] .user-badge {
 .mentors-source {
   margin-top: 0.85rem;
 }
+
+/* Official Sponsors Grid */
+.subsection-title {
+  margin: 0 0 0.85rem;
+  font-size: 1.08rem;
+  color: var(--ink);
+}
+
+.sponsors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+  gap: 0.9rem;
+  margin-bottom: 1.75rem;
+}
+
+.sponsor-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  text-decoration: none;
+  color: var(--ink-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.sponsor-card:hover {
+  border-color: var(--wp-blue);
+  color: var(--wp-blue);
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.sponsor-card img {
+  max-width: 100%;
+  height: 46px;
+  object-fit: contain;
+  display: block;
+}

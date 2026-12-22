@@ -253,6 +253,7 @@
   };
 
   Object.assign(NEW_UI_EN, {
+    sponsorsTitle: "Official Program Sponsors",
     navMentors: "Mentors",
     mentorsTitle: "Official WordPress Credits Mentors",
     mentorsDesc: "Complete alphabetical directory of active WordPress Credits mentors sorted by first and last name.",
@@ -263,6 +264,7 @@
   });
 
   Object.assign(NEW_UI_FA, {
+    sponsorsTitle: "اسپانسرهای رسمی برنامه",
     navMentors: "مربیان",
     mentorsTitle: "فهرست کامل مربیان وردپرس کردیتس",
     mentorsDesc: "فهرست کامل و به‌روز مربیان فعال برنامه WordPress Credits به ترتیب الفبای نام و نام خانوادگی.",
@@ -273,6 +275,7 @@
   });
 
   Object.assign(NEW_UI_ES, {
+    sponsorsTitle: "Patrocinadores oficiales del programa",
     navMentors: "Mentores",
     mentorsTitle: "Mentores oficiales de WordPress Credits",
     mentorsDesc: "Directorio alfabético completo de mentores activos ordenados por nombre y apellido.",
