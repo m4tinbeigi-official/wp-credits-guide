@@ -1543,3 +1543,175 @@ html[dir="rtl"] .user-badge {
   object-fit: contain;
   display: block;
 }
+
+/* Mentors Photo Wall & Hover Details */
+.mentors-wall {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(108px, 1fr));
+  gap: 0.9rem;
+  align-items: start;
+}
+
+.mentors-wall.photos-only {
+  grid-template-columns: repeat(auto-fill, minmax(78px, 1fr));
+  gap: 0.55rem;
+}
+
+.mentor-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  text-decoration: none;
+  color: var(--ink);
+  padding: 0.35rem 0.25rem;
+  border-radius: 12px;
+  transition: transform 0.16s ease, z-index 0s;
+}
+
+.mentor-tile:hover,
+.mentor-tile:focus-visible {
+  text-decoration: none;
+  z-index: 30;
+  outline: none;
+}
+
+.mentor-avatar-wrap {
+  position: relative;
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2.5px solid var(--surface);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.mentors-wall.photos-only .mentor-avatar-wrap {
+  width: 68px;
+  height: 68px;
+}
+
+.mentor-tile:hover .mentor-avatar-wrap,
+.mentor-tile:focus-visible .mentor-avatar-wrap {
+  transform: scale(1.1);
+  border-color: var(--wp-blue);
+  box-shadow: 0 8px 22px rgba(34, 113, 177, 0.28);
+}
+
+.mentor-initials {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.03em;
+  user-select: none;
+}
+
+.mentor-avatar-wrap img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.22s ease;
+}
+
+.mentor-avatar-wrap img.loaded {
+  opacity: 1;
+}
+
+.mentor-tile-name {
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--ink);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.mentors-wall.photos-only .mentor-tile-name {
+  display: none;
+}
+
+/* Hover / Focus Detail Popover */
+.mentor-popover {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%) translateY(6px);
+  width: 235px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem 0.85rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  z-index: 40;
+  text-align: start;
+}
+
+.mentor-tile:hover .mentor-popover,
+.mentor-tile:focus-visible .mentor-popover {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.popover-name {
+  display: block;
+  font-size: 0.92rem;
+  color: var(--ink);
+  margin-bottom: 0.3rem;
+}
+
+.popover-line {
+  font-size: 0.79rem;
+  color: var(--ink-muted);
+  display: flex;
+  align-items: center;
+  gap: 0.32rem;
+  margin-top: 0.16rem;
+}
+
+.popover-areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-top: 0.45rem;
+}
+
+.popover-cta {
+  margin-top: 0.5rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--wp-blue);
+}
+
+@media (max-width: 640px) {
+  .mentors-wall {
+    grid-template-columns: repeat(auto-fill, minmax(86px, 1fr));
+    gap: 0.65rem;
+  }
+
+  .mentors-wall.photos-only {
+    grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+    gap: 0.45rem;
+  }
+
+  .mentor-avatar-wrap {
+    width: 64px;
+    height: 64px;
+  }
+
+  .mentors-wall.photos-only .mentor-avatar-wrap {
+    width: 56px;
+    height: 56px;
+  }
+}

@@ -443,28 +443,16 @@
         <div class="section-head">
           <div>
             <h2 data-i18n="mentorsTitle">Official WordPress Credits Mentors</h2>
-            <p class="section-desc" data-i18n="mentorsDesc">Complete alphabetical directory of active WordPress Credits mentors sorted by first and last name.</p>
+            <p class="section-desc" data-i18n="mentorsDesc">Hover or tap any mentor photo to see full details. Sorted alphabetically by first and last name.</p>
           </div>
           <div class="mentors-toolbar">
             <input type="search" id="mentors-search" class="mentors-search" placeholder="Search name, country, language, or team..." aria-label="Search mentors" />
+            <button type="button" id="mentors-names-toggle" class="btn btn-secondary btn-sm" aria-pressed="true">Show names</button>
             <span id="mentors-count" class="stage-summary-pill">118 mentors</span>
           </div>
         </div>
 
-        <div class="table-wrap mentors-table-wrap">
-          <table class="data-table mentors-table">
-            <thead>
-              <tr>
-                <th class="col-num">#</th>
-                <th data-i18n="colMentorName">Full Name</th>
-                <th data-i18n="colCountry">Country</th>
-                <th data-i18n="colLanguages">Languages</th>
-                <th data-i18n="colAreas">Contribution Areas</th>
-              </tr>
-            </thead>
-            <tbody id="mentors-tbody"></tbody>
-          </table>
-        </div>
+        <div id="mentors-grid" class="mentors-wall" aria-live="polite"></div>
 
         <p class="field-hint mentors-source">
           Sources: <a href="https://make.wordpress.org/community/handbook/education/credits/#mentors" target="_blank" rel="noopener">Make WordPress Community — Official Mentors Directory ↗</a> · <a href="https://make.wordpress.org/community/2026/12/18/wp-credits-eoy-update/" target="_blank" rel="noopener">2026 End of Year Update ↗</a>
